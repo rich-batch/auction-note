@@ -3,7 +3,7 @@ title: "경기 파주 두보아파트 60㎡ 경매 (2026타경61667)"
 author: "rich-batch"
 date: 2026-11-29
 lastmod: 2026-11-29
-draft: true
+draft: false
 case: "goyang-2026ta61667"
 categories: ["권리분석·명도"]
 tags: [파주시, 아파트, "인수 권리 없음", 강제경매, 근저당권, 최저매각가격]

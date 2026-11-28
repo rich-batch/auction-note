@@ -3,7 +3,7 @@ title: "경기 파주 가람마을4단지한양수자인 120㎡ 경매 (2022타�
 author: "rich-batch"
 date: 2026-11-29
 lastmod: 2026-11-29
-draft: true
+draft: false
 case: "goyang-2022ta6191"
 categories: ["권리분석·명도"]
 tags: [파주시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 유찰]

@@ -3,7 +3,7 @@ title: "경기 고양 햇빛마을아파트 85㎡ 경매 (2025타경62747)"
 author: "rich-batch"
 date: 2026-11-29
 lastmod: 2026-11-29
-draft: true
+draft: false
 case: "goyang-2025ta62747"
 categories: ["권리분석·명도"]
 tags: [고양시 덕양구, 아파트, "인수 권리 없음", 임의경매, 근저당권, 실거래가]
