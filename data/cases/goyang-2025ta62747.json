@@ -1,0 +1,327 @@
+{
+  "id": "goyang-2025ta62747",
+  "source": {
+    "checked_at": "2026-11-29",
+    "documents": [
+      "매각물건명세서",
+      "현황조사서"
+    ],
+    "type": "court",
+    "note": "법원경매정보 courtauction.go.kr — court-auction-notice-search로 조회(사건 조회 + 2026-12-09 매각공고 상세). 청구금액 421,540,524원."
+  },
+  "case": {
+    "number": "2025타경62747",
+    "item_no": 1,
+    "court": "의정부지방법원",
+    "kind": "임의경매",
+    "category": "apartment",
+    "region": "경기도 고양시 덕양구 행신동 895 햇빛마을아파트 1812동 3층302호",
+    "area_m2": 84.79
+  },
+  "sale": {
+    "appraisal": 482000000,
+    "minimum": 482000000,
+    "failed_rounds": 0,
+    "sale_date": "2026-12-09",
+    "dividend_deadline": "2025-06-26",
+    "resale": false
+  },
+  "rights": [
+    {
+      "date": "2017-06-02",
+      "receipt_no": null,
+      "kind": "근저당권",
+      "amount": null,
+      "holder_type": "은행",
+      "note": "매각물건명세서 \"최선순위 설정\"(법원경매정보 물건상세, 2026-11-29 조회) — 등기부는 보지 않음(유료). 금액·접수번호·후순위 등기는 미확인"
+    }
+  ],
+  "tenants": [],
+  "special": [],
+  "spec_sheet": {
+    "base_right_text": "2017. 6. 2.근저당",
+    "surviving_rights_text": "",
+    "superficies_text": "",
+    "remarks": ""
+  },
+  "market": {
+    "trades": [
+      {
+        "source": "molit",
+        "date": "2026-11-14",
+        "price": 520000000,
+        "area_m2": 84.79,
+        "floor": 11
+      },
+      {
+        "source": "molit",
+        "date": "2026-10-26",
+        "price": 430000000,
+        "area_m2": 84.79,
+        "floor": 2
+      },
+      {
+        "source": "molit",
+        "date": "2026-08-25",
+        "price": 504000000,
+        "area_m2": 84.79,
+        "floor": 14
+      },
+      {
+        "source": "molit",
+        "date": "2026-08-12",
+        "price": 505000000,
+        "area_m2": 84.79,
+        "floor": 10
+      },
+      {
+        "source": "molit",
+        "date": "2026-08-01",
+        "price": 495000000,
+        "area_m2": 84.9,
+        "floor": 14
+      },
+      {
+        "source": "molit",
+        "date": "2026-05-18",
+        "price": 495000000,
+        "area_m2": 84.79,
+        "floor": 19
+      },
+      {
+        "source": "molit",
+        "date": "2026-05-04",
+        "price": 460000000,
+        "area_m2": 84.79,
+        "floor": 3
+      },
+      {
+        "source": "molit",
+        "date": "2026-05-03",
+        "price": 480000000,
+        "area_m2": 84.79,
+        "floor": 3
+      },
+      {
+        "source": "molit",
+        "date": "2026-04-15",
+        "price": 464000000,
+        "area_m2": 84.79,
+        "floor": 6
+      },
+      {
+        "source": "molit",
+        "date": "2026-04-11",
+        "price": 470000000,
+        "area_m2": 84.79,
+        "floor": 18
+      },
+      {
+        "source": "molit",
+        "date": "2026-04-03",
+        "price": 500000000,
+        "area_m2": 84.79,
+        "floor": 16
+      },
+      {
+        "source": "molit",
+        "date": "2026-03-30",
+        "price": 470000000,
+        "area_m2": 84.79,
+        "floor": 14
+      },
+      {
+        "source": "molit",
+        "date": "2026-03-30",
+        "price": 450000000,
+        "area_m2": 84.9,
+        "floor": 1
+      },
+      {
+        "source": "molit",
+        "date": "2026-03-30",
+        "price": 480000000,
+        "area_m2": 84.79,
+        "floor": 19
+      },
+      {
+        "source": "molit",
+        "date": "2026-03-21",
+        "price": 463000000,
+        "area_m2": 84.79,
+        "floor": 4
+      },
+      {
+        "source": "molit",
+        "date": "2026-03-16",
+        "price": 468000000,
+        "area_m2": 84.79,
+        "floor": 13
+      },
+      {
+        "source": "molit",
+        "date": "2026-03-07",
+        "price": 470000000,
+        "area_m2": 84.79,
+        "floor": 14
+      },
+      {
+        "source": "molit",
+        "date": "2026-03-05",
+        "price": 458000000,
+        "area_m2": 84.79,
+        "floor": 9
+      },
+      {
+        "source": "molit",
+        "date": "2026-03-03",
+        "price": 478000000,
+        "area_m2": 84.79,
+        "floor": 11
+      },
+      {
+        "source": "molit",
+        "date": "2026-01-31",
+        "price": 517000000,
+        "area_m2": 84.79,
+        "floor": 7
+      },
+      {
+        "source": "molit",
+        "date": "2026-01-31",
+        "price": 460000000,
+        "area_m2": 84.79,
+        "floor": 6
+      },
+      {
+        "source": "molit",
+        "date": "2026-01-13",
+        "price": 510000000,
+        "area_m2": 84.9,
+        "floor": 14
+      },
+      {
+        "source": "molit",
+        "date": "2026-01-11",
+        "price": 504000000,
+        "area_m2": 84.79,
+        "floor": 17
+      },
+      {
+        "source": "molit",
+        "date": "2026-01-08",
+        "price": 505000000,
+        "area_m2": 84.9,
+        "floor": 12
+      },
+      {
+        "source": "molit",
+        "date": "2026-01-06",
+        "price": 490000000,
+        "area_m2": 84.79,
+        "floor": 8
+      },
+      {
+        "source": "molit",
+        "date": "2025-12-10",
+        "price": 475000000,
+        "area_m2": 84.79,
+        "floor": 15
+      }
+    ],
+    "source_url": "https://rt.molit.go.kr/pt/xls/xls.do",
+    "checked_at": "2026-11-29"
+  },
+  "result": {
+    "outcome": null,
+    "winning_bid": null,
+    "bidders": null,
+    "checked_at": null
+  },
+  "computed": {
+    "engine_version": 8,
+    "input_hash": "062e36295e55e5aa",
+    "computed_at": "2026-11-28",
+    "base_right": {
+      "index": 0,
+      "date": "2017-06-02",
+      "kind": "근저당권"
+    },
+    "rights": [
+      {
+        "index": 0,
+        "date": "2017-06-02",
+        "kind": "근저당권",
+        "amount": null,
+        "effect": "소멸",
+        "reason": "말소기준권리"
+      }
+    ],
+    "tenants": [],
+    "ownership_risk": false,
+    "assumed_total_min": 0,
+    "assumed_total_max": 0,
+    "minimum_ratio": 100,
+    "deposit_rate": 0.1,
+    "bid_deposit": 48200000,
+    "minimum_plus_assumed_min": 482000000,
+    "minimum_plus_assumed_max": 482000000,
+    "price_gap": {
+      "market_avg": 481576923,
+      "trade_count": 26,
+      "diff_minimum": -423077,
+      "gap_min": -423077,
+      "gap_max": -423077,
+      "basis_source": "molit",
+      "basis_label": "국토부 실거래가",
+      "by_source": [
+        {
+          "source": "molit",
+          "kind": null,
+          "label": "국토부 실거래가",
+          "count": 26,
+          "avg": 481576923,
+          "diff_minimum": -423077,
+          "gap_min": -423077,
+          "gap_max": -423077
+        }
+      ]
+    },
+    "score": {
+      "items": [
+        {
+          "key": "price",
+          "label": "가격 수준",
+          "value": "국토부 실거래가 481,576,923원(26건)의 100% · 감정가의 100%",
+          "stars": 0,
+          "note": "최저가가 비슷한 물건 시세보다 낮을수록 별점이 높다(30% 이상 낮으면 5점). 떠안을 금액은 \"권리 인수 위험\"에서 따로 본다"
+        },
+        {
+          "key": "rights_risk",
+          "label": "권리 인수 위험",
+          "value": "인수 예상 최대 0원(최저가의 0%)",
+          "stars": 5,
+          "note": "매수인이 추가로 떠안을 수 있는 금액이 최저가 대비 적을수록 별점이 높다"
+        },
+        {
+          "key": "tenant_risk",
+          "label": "임차인 위험",
+          "value": "인수 부담 남는 대항력 임차인 0명",
+          "stars": 5,
+          "note": "대항력 있고 배당으로 보증금을 다 받지 못하는 임차인이 적을수록 별점이 높다"
+        },
+        {
+          "key": "review_load",
+          "label": "확인 필요 사항",
+          "value": "특수 사항 0건, 계산 도구 확인 요청 0건",
+          "stars": 5,
+          "note": "코드가 판정하지 못해 사람이 서류·현장으로 확인해야 하는 항목이 적을수록 별점이 높다"
+        }
+      ],
+      "total_stars": 4,
+      "rated_count": 4,
+      "has_price_gap": true
+    },
+    "review": []
+  }
+}
