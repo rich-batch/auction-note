@@ -7,21 +7,24 @@
         "five_hour": 0.01,
         "seven_day": 0.17
       },
-      "finished_at": "2026-11-29T23:29:38.977Z",
+      "finished_at": "2026-11-29T23:29:48.424Z",
       "end": {
         "five_hour": 0.08,
         "seven_day": 0.18
       },
       "articles": [
-        "seoul-central-2026ta100316,pyeongtaek-2026ta50695,pyeongtaek-2026ta50181,pyeongtaek-2026ta50029"
+        "seoul-central-2026ta100316",
+        "pyeongtaek-2026ta50695",
+        "pyeongtaek-2026ta50181",
+        "pyeongtaek-2026ta50029"
       ],
       "used": {
         "five_hour": 0.07,
         "seven_day": 0.01
       },
       "per_article": {
-        "five_hour": 0.07,
-        "seven_day": 0.01
+        "five_hour": 0.018,
+        "seven_day": 0.003
       }
     }
   ]
