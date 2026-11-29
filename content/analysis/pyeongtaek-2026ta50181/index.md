@@ -3,7 +3,7 @@ title: "경기 평택 명지미래힐아파트 83㎡ 경매 (2026타경50181)"
 author: "rich-batch"
 date: 2026-11-30
 lastmod: 2026-11-30
-draft: true
+draft: false
 case: "pyeongtaek-2026ta50181"
 categories: ["권리분석·명도"]
 tags: [평택시, 아파트, "인수 권리 없음", 근저당권, 임의경매, 유찰]

@@ -3,7 +3,7 @@ title: "서울 서초구 반포센트럴자이 85㎡ 경매 (2026타경100316)"
 author: "rich-batch"
 date: 2026-11-30
 lastmod: 2026-11-30
-draft: true
+draft: false
 case: "seoul-central-2026ta100316"
 categories: ["권리분석·명도"]
 tags: [서초구, 아파트, "인수 권리 없음", 말소기준권리, 근저당권, 유찰]

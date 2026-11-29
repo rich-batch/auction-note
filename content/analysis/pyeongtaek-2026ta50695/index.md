@@ -3,7 +3,7 @@ title: "경기 평택 고덕국제신도시리슈빌레이크파크 85㎡ 경매
 author: "rich-batch"
 date: 2026-11-30
 lastmod: 2026-11-30
-draft: true
+draft: false
 case: "pyeongtaek-2026ta50695"
 categories: ["권리분석·명도"]
 tags: [평택시, 아파트, "인수 권리 없음", 강제경매, 근저당권, 말소기준권리]
