@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "runs": [
+    {
+      "started_at": "2026-11-30T22:14:06.882Z",
+      "start": {
+        "five_hour": 0,
+        "seven_day": 0.18
+      },
+      "finished_at": "2026-11-30T22:48:50.772Z",
+      "end": {
+        "five_hour": 0.13,
+        "seven_day": 0.19
+      },
+      "articles": [
+        "seoul-seobu-2026ta50397,uijeongbu-2026ta71596,uijeongbu-2026ta71584,uijeongbu-2026ta71404,uijeongbu-2026ta303,uijeongbu-2026ta150,seoul-bukbu-2026ta10454,seoul-bukbu-2025ta13782,seoul-seobu-2026ta50353,seoul-seobu-2023ta50775"
+      ],
+      "used": {
+        "five_hour": 0.13,
+        "seven_day": 0.01
+      },
+      "per_article": {
+        "five_hour": 0.13,
+        "seven_day": 0.01
+      }
+    }
+  ]
+}
