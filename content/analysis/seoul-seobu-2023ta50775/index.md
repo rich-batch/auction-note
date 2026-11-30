@@ -3,7 +3,7 @@ title: "서울 용산구 용산더프라임 85㎡ 경매 (2023타경50775)"
 author: "rich-batch"
 date: 2026-12-01
 lastmod: 2026-12-01
-draft: true
+draft: false
 case: "seoul-seobu-2023ta50775"
 categories: ["권리분석·명도"]
 tags: [용산구, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 강제경매]

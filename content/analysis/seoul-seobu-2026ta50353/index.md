@@ -3,7 +3,7 @@ title: "서울 마포구 삼환나띠르빌 85㎡ 경매 (2026타경50353)"
 author: "rich-batch"
 date: 2026-12-01
 lastmod: 2026-12-01
-draft: true
+draft: false
 case: "seoul-seobu-2026ta50353"
 categories: ["권리분석·명도"]
 tags: [마포구, 아파트, "인수 권리 없음", 가압류, 말소기준권리, 강제경매]

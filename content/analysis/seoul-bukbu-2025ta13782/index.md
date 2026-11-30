@@ -3,7 +3,7 @@ title: "서울 도봉구 동아에코빌아파트 106㎡ 경매 (2025타경13782
 author: "rich-batch"
 date: 2026-12-01
 lastmod: 2026-12-01
-draft: true
+draft: false
 case: "seoul-bukbu-2025ta13782"
 categories: ["권리분석·명도"]
 tags: [도봉구, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 유찰]

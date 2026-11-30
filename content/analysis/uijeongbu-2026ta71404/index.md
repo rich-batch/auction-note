@@ -3,7 +3,7 @@ title: "경기 의정부 금광포란재이너스아파트 85㎡ 경매 (2026타
 author: "rich-batch"
 date: 2026-12-01
 lastmod: 2026-12-01
-draft: true
+draft: false
 case: "uijeongbu-2026ta71404"
 categories: ["권리분석·명도"]
 tags: [의정부시, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 유찰]

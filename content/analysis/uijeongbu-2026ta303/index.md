@@ -3,7 +3,7 @@ title: "경기 동두천 동두천에코휴먼빌2차아파트 85㎡ 경매 (202
 author: "rich-batch"
 date: 2026-12-01
 lastmod: 2026-12-01
-draft: true
+draft: false
 case: "uijeongbu-2026ta303"
 categories: ["권리분석·명도"]
 tags: [동두천시, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 감정가]

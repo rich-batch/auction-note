@@ -3,7 +3,7 @@ title: "서울 서대문구 홍은동풍림아이원아파트 131㎡ 경매 (202
 author: "rich-batch"
 date: 2026-12-01
 lastmod: 2026-12-01
-draft: true
+draft: false
 case: "seoul-seobu-2026ta50397"
 categories: ["권리분석·명도"]
 tags: [서대문구, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 인도명령]
