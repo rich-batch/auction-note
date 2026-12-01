@@ -13,15 +13,16 @@
         "seven_day": 0.21
       },
       "articles": [
-        "suwon-2025ta58505,suwon-2025ta57404"
+        "suwon-2025ta58505",
+        "suwon-2025ta57404"
       ],
       "used": {
         "five_hour": 0.08,
         "seven_day": 0.01
       },
       "per_article": {
-        "five_hour": 0.08,
-        "seven_day": 0.01
+        "five_hour": 0.04,
+        "seven_day": 0.005
       }
     }
   ]
