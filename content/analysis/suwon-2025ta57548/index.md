@@ -3,7 +3,7 @@ title: "경기 용인 동백광명샤인빌 18㎡ 경매 (2025타경57548)"
 author: "rich-batch"
 date: 2026-11-27
 lastmod: 2026-11-27
-draft: true
+draft: false
 case: "suwon-2025ta57548"
 categories: ["권리분석·명도"]
 tags: [기흥구, 아파트, "인수 가능 금액 있음", "임차권등기", 임차인 보증금 인수 가능, 대항력, 압류, 토지별도등기]
