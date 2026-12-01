@@ -46,7 +46,7 @@ jobs:
       - name: Hugo 설치
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "latest"
+          hugo-version: "0.170.1" # 0.171.0부터 site.Data가 제거돼 빌드 실패(2026-12-01) — hugo.Data로 옮기기 전까지 고정
           extended: true # PaperMod 테마가 요구하는 Hugo Extended(Sass 처리) 버전 사용
 
       # 3) 사이트를 빌드한다 → 결과물이 public/ 폴더에 쌓인다

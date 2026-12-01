@@ -32,7 +32,7 @@ jobs:
       - name: Hugo 설치
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "latest"
+          hugo-version: "0.170.1" # 0.171.0부터 site.Data가 제거돼 빌드 실패(2026-12-01) — hugo.Data로 옮기기 전까지 고정
           extended: true
 
       - name: PR 본문에 확인 목록 넣기
