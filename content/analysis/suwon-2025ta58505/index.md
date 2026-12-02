@@ -3,7 +3,7 @@ title: "경기 용인 동아아파트 85㎡ 경매 (2025타경58505)"
 author: "rich-batch"
 date: 2026-12-02
 lastmod: 2026-12-02
-draft: true
+draft: false
 case: "suwon-2025ta58505"
 categories: ["권리분석·명도"]
 tags: [용인시 처인구, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 인도명령]

@@ -3,7 +3,7 @@ title: "경기 오산 오산고현아이파크 85㎡ 경매 (2025타경57404)"
 author: "rich-batch"
 date: 2026-12-02
 lastmod: 2026-12-02
-draft: true
+draft: false
 case: "suwon-2025ta57404"
 categories: ["권리분석·명도"]
 tags: [오산시, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 유찰]
