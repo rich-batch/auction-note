@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "runs": [
+    {
+      "started_at": "2026-12-02T22:14:27.400Z",
+      "start": {
+        "five_hour": 0.01,
+        "seven_day": 0.25
+      },
+      "finished_at": "2026-12-02T22:38:08.405Z",
+      "end": {
+        "five_hour": 0.09,
+        "seven_day": 0.26
+      },
+      "articles": [
+        "seoul-nambu-2024ta139034,seoul-dongbu-2025ta52014,seoul-central-2026ta100843,seoul-central-2026ta100434,seoul-nambu-2026ta4992"
+      ],
+      "used": {
+        "five_hour": 0.08,
+        "seven_day": 0.01
+      },
+      "per_article": {
+        "five_hour": 0.08,
+        "seven_day": 0.01
+      }
+    }
+  ]
+}
