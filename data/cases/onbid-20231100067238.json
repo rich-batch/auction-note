@@ -52,9 +52,51 @@
         "outcome": "유찰",
         "winning_bid": null,
         "bidders": null
+      },
+      {
+        "date": "2026-11-10",
+        "minimum": 184000000,
+        "outcome": "유찰",
+        "winning_bid": null,
+        "bidders": null
+      },
+      {
+        "date": "2026-11-12",
+        "minimum": 166000000,
+        "outcome": "유찰",
+        "winning_bid": null,
+        "bidders": null
+      },
+      {
+        "date": "2026-11-17",
+        "minimum": 150000000,
+        "outcome": "유찰",
+        "winning_bid": null,
+        "bidders": null
+      },
+      {
+        "date": "2026-11-19",
+        "minimum": 135000000,
+        "outcome": "유찰",
+        "winning_bid": null,
+        "bidders": null
+      },
+      {
+        "date": "2026-11-24",
+        "minimum": 122000000,
+        "outcome": "유찰",
+        "winning_bid": null,
+        "bidders": null
+      },
+      {
+        "date": "2026-11-26",
+        "minimum": 110000000,
+        "outcome": "유찰",
+        "winning_bid": null,
+        "bidders": null
       }
     ],
-    "checked_at": "2026-11-08"
+    "checked_at": "2026-12-02"
   },
   "computed": {
     "engine_version": 8,

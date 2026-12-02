@@ -57,9 +57,23 @@
         "outcome": "유찰",
         "winning_bid": null,
         "bidders": null
+      },
+      {
+        "date": "2026-11-10",
+        "minimum": 327300000,
+        "outcome": "유찰",
+        "winning_bid": null,
+        "bidders": null
+      },
+      {
+        "date": "2026-11-17",
+        "minimum": 307700000,
+        "outcome": "매각",
+        "winning_bid": 307750000,
+        "bidders": 1
       }
     ],
-    "checked_at": "2026-11-08"
+    "checked_at": "2026-12-02"
   },
   "computed": {
     "engine_version": 8,
