@@ -3,7 +3,7 @@ title: "서울 강동구 한솔브리즈아파트 85㎡ 경매 (2025타경52014)
 author: "rich-batch"
 date: 2026-12-03
 lastmod: 2026-12-03
-draft: true
+draft: false
 case: "seoul-dongbu-2025ta52014"
 categories: ["권리분석·명도"]
 tags: [강동구, 아파트, "인수 권리 없음", 근저당권, 신건, 실거래가]

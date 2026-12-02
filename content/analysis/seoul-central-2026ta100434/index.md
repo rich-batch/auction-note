@@ -3,7 +3,7 @@ title: "서울 서초구 힐스나인빌리지 153㎡ 경매 (2026타경100434)"
 author: "rich-batch"
 date: 2026-12-03
 lastmod: 2026-12-03
-draft: true
+draft: false
 case: "seoul-central-2026ta100434"
 categories: ["권리분석·명도"]
 tags: [서초구, 아파트, "인수 권리 없음", 근저당권, 유찰, 실거래가]

@@ -3,7 +3,7 @@ title: "서울 양천구 신월1차보람쉬움아파트 58㎡ 경매 (2026타�
 author: "rich-batch"
 date: 2026-12-03
 lastmod: 2026-12-03
-draft: true
+draft: false
 case: "seoul-nambu-2026ta4992"
 categories: ["권리분석·명도"]
 tags: [양천구, 아파트, "인수 권리 없음", 근저당권, 신건]

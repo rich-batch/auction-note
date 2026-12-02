@@ -3,7 +3,7 @@ title: "서울 중구 순화동 더 샵 85㎡ 경매 (2026타경100843)"
 author: "rich-batch"
 date: 2026-12-03
 lastmod: 2026-12-03
-draft: true
+draft: false
 case: "seoul-central-2026ta100843"
 categories: ["권리분석·명도"]
 tags: [중구, 아파트, "인수 권리 없음", 가압류, 강제경매, 신건]

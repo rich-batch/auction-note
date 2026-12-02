@@ -3,7 +3,7 @@ title: "서울 구로구 상우아파트 96㎡ 경매 (2024타경139034)"
 author: "rich-batch"
 date: 2026-12-03
 lastmod: 2026-12-03
-draft: true
+draft: false
 case: "seoul-nambu-2024ta139034"
 categories: ["권리분석·명도"]
 tags: [구로구, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 실거래가]
