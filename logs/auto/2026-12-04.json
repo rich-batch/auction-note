@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "runs": [
+    {
+      "started_at": "2026-12-03T22:14:03.269Z",
+      "start": {
+        "five_hour": 0.01,
+        "seven_day": 0.27
+      },
+      "finished_at": "2026-12-03T22:39:36.021Z",
+      "end": {
+        "five_hour": 0.13,
+        "seven_day": 0.28
+      },
+      "articles": [
+        "goyang-2026ta61726",
+        "goyang-2026ta61637",
+        "goyang-2026ta61064",
+        "namyangju-2026ta20132",
+        "namyangju-2025ta4623",
+        "goyang-2026ta61452",
+        "goyang-2026ta60931",
+        "goyang-2023ta80356",
+        "goyang-2025ta7263"
+      ],
+      "used": {
+        "five_hour": 0.12,
+        "seven_day": 0.01
+      },
+      "per_article": {
+        "five_hour": 0.013,
+        "seven_day": 0.001
+      }
+    }
+  ]
+}
