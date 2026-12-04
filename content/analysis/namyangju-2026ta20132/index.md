@@ -3,7 +3,7 @@ title: "경기 남양주 금강펜테리움아파트 85㎡ 경매 (2026타경201
 author: "rich-batch"
 date: 2026-12-04
 lastmod: 2026-12-04
-draft: true
+draft: false
 case: "namyangju-2026ta20132"
 categories: ["권리분석·명도"]
 tags: [남양주시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 취하]

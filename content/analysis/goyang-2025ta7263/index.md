@@ -3,7 +3,7 @@ title: "경기 파주 파주운정신도시디에트르더클래스아파트 85�
 author: "rich-batch"
 date: 2026-12-04
 lastmod: 2026-12-04
-draft: true
+draft: false
 case: "goyang-2025ta7263"
 categories: ["권리분석·명도"]
 tags: [파주시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 실거래가]

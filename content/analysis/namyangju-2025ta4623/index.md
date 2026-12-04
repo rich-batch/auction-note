@@ -3,7 +3,7 @@ title: "경기 남양주 창현두산아파트 60㎡ 경매 (2025타경4623)"
 author: "rich-batch"
 date: 2026-12-04
 lastmod: 2026-12-04
-draft: true
+draft: false
 case: "namyangju-2025ta4623"
 categories: ["권리분석·명도"]
 tags: [남양주시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 유찰]
