@@ -13,15 +13,20 @@
         "seven_day": 0.02
       },
       "articles": [
-        "pyeongtaek-2026ta50332,ansan-2026ta50100,ansan-2025ta53786,anyang-2025ta101563,ansan-2025ta1013,ansan-2025ta929"
+        "pyeongtaek-2026ta50332",
+        "ansan-2026ta50100",
+        "ansan-2025ta53786",
+        "anyang-2025ta101563",
+        "ansan-2025ta1013",
+        "ansan-2025ta929"
       ],
       "used": {
         "five_hour": 0.12,
         "seven_day": 0.02
       },
       "per_article": {
-        "five_hour": 0.12,
-        "seven_day": 0.02
+        "five_hour": 0.02,
+        "seven_day": 0.0033
       }
     }
   ]
