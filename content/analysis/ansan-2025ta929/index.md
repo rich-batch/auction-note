@@ -3,7 +3,7 @@ title: "경기 시흥 시흥배곧신도시이지더원2차에듀그린 85㎡ �
 author: "rich-batch"
 date: 2026-12-05
 lastmod: 2026-12-05
-draft: true
+draft: false
 case: "ansan-2025ta929"
 categories: ["권리분석·명도"]
 tags: [시흥시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 말소기준권리]

@@ -3,7 +3,7 @@ title: "경기 시흥 삼호가든아파트 85㎡ 경매 (2025타경53786)"
 author: "rich-batch"
 date: 2026-12-05
 lastmod: 2026-12-05
-draft: true
+draft: false
 case: "ansan-2025ta53786"
 categories: ["권리분석·명도"]
 tags: [시흥시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 말소기준권리]

@@ -3,7 +3,7 @@ title: "경기 안양 아성아파트 76㎡ 경매 (2025타경101563)"
 author: "rich-batch"
 date: 2026-12-05
 lastmod: 2026-12-05
-draft: true
+draft: false
 case: "anyang-2025ta101563"
 categories: ["권리분석·명도"]
 tags: [안양시, 아파트, "인수 권리 없음", 강제경매, 근저당권, 말소기준권리]
