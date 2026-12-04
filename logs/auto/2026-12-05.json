@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "runs": [
+    {
+      "started_at": "2026-12-04T22:14:09.202Z",
+      "start": {
+        "five_hour": 0.01,
+        "seven_day": 0
+      },
+      "finished_at": "2026-12-04T23:03:30.076Z",
+      "end": {
+        "five_hour": 0.13,
+        "seven_day": 0.02
+      },
+      "articles": [
+        "pyeongtaek-2026ta50332,ansan-2026ta50100,ansan-2025ta53786,anyang-2025ta101563,ansan-2025ta1013,ansan-2025ta929"
+      ],
+      "used": {
+        "five_hour": 0.12,
+        "seven_day": 0.02
+      },
+      "per_article": {
+        "five_hour": 0.12,
+        "seven_day": 0.02
+      }
+    }
+  ]
+}
