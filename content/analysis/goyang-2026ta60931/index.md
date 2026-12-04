@@ -3,7 +3,7 @@ title: "경기 고양 내안애양우아파트 85㎡ 경매 (2026타경60931)"
 author: "rich-batch"
 date: 2026-12-04
 lastmod: 2026-12-04
-draft: true
+draft: false
 case: "goyang-2026ta60931"
 categories: ["권리분석·명도"]
 tags: [고양시 덕양구, 아파트, "인수 권리 없음", 임의경매, 근저당권, 유찰]

@@ -3,7 +3,7 @@ title: "경기 파주 한빛마을1단지한라비발디센트럴파크 120㎡ �
 author: "rich-batch"
 date: 2026-12-04
 lastmod: 2026-12-04
-draft: true
+draft: false
 case: "goyang-2023ta80356"
 categories: ["권리분석·명도"]
 tags: [파주시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 유찰]
