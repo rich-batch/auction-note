@@ -7,21 +7,25 @@
         "five_hour": 0.01,
         "seven_day": 0.02
       },
-      "finished_at": "2026-12-05T22:54:41.250Z",
+      "finished_at": "2026-12-05T22:54:49.476Z",
       "end": {
         "five_hour": 0.08,
         "seven_day": 0.03
       },
       "articles": [
-        "seoul-seobu-2025ta52341,uijeongbu-2026ta70415,uijeongbu-2024ta85003,namyangju-2025ta72594,namyangju-2025ta72546"
+        "seoul-seobu-2025ta52341",
+        "uijeongbu-2026ta70415",
+        "uijeongbu-2024ta85003",
+        "namyangju-2025ta72594",
+        "namyangju-2025ta72546"
       ],
       "used": {
         "five_hour": 0.07,
         "seven_day": 0.01
       },
       "per_article": {
-        "five_hour": 0.07,
-        "seven_day": 0.01
+        "five_hour": 0.014,
+        "seven_day": 0.002
       }
     }
   ]
