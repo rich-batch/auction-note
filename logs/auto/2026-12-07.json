@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-07",
+  "runs": [
+    {
+      "started_at": "2026-12-06T22:14:02.369Z",
+      "start": {
+        "five_hour": 0.01,
+        "seven_day": 0.03
+      },
+      "finished_at": "2026-12-06T22:50:36.079Z",
+      "end": {
+        "five_hour": 0.15,
+        "seven_day": 0.05
+      },
+      "articles": [
+        "suwon-2025ta55937,suwon-2025ta57958,suwon-2025ta57633,suwon-2024ta54371,pyeongtaek-2026ta50362"
+      ],
+      "used": {
+        "five_hour": 0.14,
+        "seven_day": 0.02
+      },
+      "per_article": {
+        "five_hour": 0.14,
+        "seven_day": 0.02
+      }
+    }
+  ]
+}
