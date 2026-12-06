@@ -18,6 +18,7 @@ test('날짜: 법원경매정보에 나오는 여러 표기를 YYYY-MM-DD로', (
 test('최선순위 설정: 날짜와 종류를 나눈다', () => {
   assert.deepEqual(parseTopPriority('2023. 4. 13. 근저당권'), { date: '2023-04-13', kind: '근저당권' });
   assert.deepEqual(parseTopPriority('2023.06.20. 근저당'), { date: '2023-06-20', kind: '근저당' });
+  assert.deepEqual(parseTopPriority('2020.02.27.(근저당권)'), { date: '2020-02-27', kind: '근저당권' });
   assert.deepEqual(parseTopPriority(' 2025.01.02 개시결정 '), { date: '2025-01-02', kind: '개시결정' });
   assert.equal(parseTopPriority('근저당권 2023.06.20'), null); // 날짜로 시작하지 않으면 추측하지 않는다
   assert.equal(parseTopPriority(''), null);

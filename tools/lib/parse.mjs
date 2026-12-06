@@ -19,7 +19,8 @@ export function parseTopPriority(s) {
   const m = new RegExp(`^${DATE_RE.source}\\s*(.+)$`).exec(text);
   if (!m) return null;
   const date = parseKoDate(m[0]);
-  return date ? { date, kind: m[4].trim() } : null;
+  // "2020.02.27.(근저당권)"처럼 괄호로 감싼 표기도 있다
+  return date ? { date, kind: m[4].trim().replace(/^\((.+)\)$/, '$1').trim() } : null;
 }
 
 // 매각물건명세서 "매각으로 소멸되지 않는 권리"에서 날짜·접수번호·종류가 함께 적힌 권리를 모두 뽑는다.
