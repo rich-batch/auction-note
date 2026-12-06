@@ -3,7 +3,7 @@ title: "경기 남양주 화도효성해링턴플레이스 85㎡ 경매 (2025타
 author: "rich-batch"
 date: 2026-12-06
 lastmod: 2026-12-06
-draft: true
+draft: false
 case: "namyangju-2025ta72594"
 categories: ["권리분석·명도"]
 tags: [남양주시, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 청구금액]

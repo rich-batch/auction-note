@@ -3,7 +3,7 @@ title: "서울 은평구 예청아파트 85㎡ 경매 (2025타경52341)"
 author: "rich-batch"
 date: 2026-12-06
 lastmod: 2026-12-06
-draft: true
+draft: false
 case: "seoul-seobu-2025ta52341"
 categories: ["권리분석·명도"]
 tags: [은평구, 아파트, "인수 권리 없음", 근저당권, 임의경매, 말소기준권리]

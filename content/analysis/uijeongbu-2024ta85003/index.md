@@ -3,7 +3,7 @@ title: "경기 포천 태봉마을주공아파트 85㎡ 경매 (2024타경85003)
 author: "rich-batch"
 date: 2026-12-06
 lastmod: 2026-12-06
-draft: true
+draft: false
 case: "uijeongbu-2024ta85003"
 categories: ["권리분석·명도"]
 tags: [포천시, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 실거래가]

@@ -3,7 +3,7 @@ title: "경기 남양주 남양주라온프라이빗3단지 85㎡ 경매 (2025�
 author: "rich-batch"
 date: 2026-12-06
 lastmod: 2026-12-06
-draft: true
+draft: false
 case: "namyangju-2025ta72546"
 categories: ["권리분석·명도"]
 tags: [남양주시, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 1층]
