@@ -278,8 +278,17 @@ console.log(`\n사람이 확인 후, 비교 가능한 사례만 골라 data/case
 if (write) {
   const area = c.case?.area_m2;
   if (area == null) { console.log('\n--write: case.area_m2가 없어 비교할 면적을 고를 수 없다 — 쓰지 않음'); process.exit(0); }
-  const sameSize = sameBuilding.filter(t => t.price && t.area && Math.abs(t.area - area) / area <= 0.05 && (!until || String(t.date) <= until))
+  let sameSize = sameBuilding.filter(t => t.price && t.area && Math.abs(t.area - area) / area <= 0.05 && (!until || String(t.date) <= until))
     .sort((x, y) => String(y.date).localeCompare(String(x.date)));
+  // 한 지번에 차수가 다른 단지가 같이 있으면("삼익" 59.4㎡ ↔ "삼익3" 59.34㎡) ±5% 안에 둘 다 들어온다.
+  // 실거래 단지명이 둘 이상이면 면적이 가장 가까운 거래의 단지명만 남긴다
+  const names = new Set(sameSize.map(t => t.name ?? ''));
+  if (names.size > 1) {
+    const closest = sameSize.reduce((a, t) => (Math.abs(t.area - area) < Math.abs(a.area - area) ? t : a));
+    const dropped = sameSize.filter(t => (t.name ?? '') !== (closest.name ?? ''));
+    sameSize = sameSize.filter(t => (t.name ?? '') === (closest.name ?? ''));
+    console.log(`\n--write: 단지명이 여럿(${[...names].join(', ')}) — 면적이 가장 가까운 "${closest.name}"만 쓰고 ${dropped.length}건 제외`);
+  }
   // 오래 조회해도(--months 36) 평균이 옛 시세로 끌리지 않게: 최근 1년 거래가 있으면 그것만, 없으면 가장 최근 3건만
   const ref = until ?? todayKST();
   const yearAgo = `${Number(ref.slice(0, 4)) - 1}${ref.slice(4)}`;
