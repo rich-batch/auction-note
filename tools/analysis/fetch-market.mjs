@@ -281,13 +281,19 @@ if (write) {
   let sameSize = sameBuilding.filter(t => t.price && t.area && Math.abs(t.area - area) / area <= 0.05 && (!until || String(t.date) <= until))
     .sort((x, y) => String(y.date).localeCompare(String(x.date)));
   // 한 지번에 차수가 다른 단지가 같이 있으면("삼익" 59.4㎡ ↔ "삼익3" 59.34㎡) ±5% 안에 둘 다 들어온다.
-  // 실거래 단지명이 둘 이상이면 면적이 가장 가까운 거래의 단지명만 남긴다
+  // 실거래 단지명이 둘 이상이면 한 단지명만 남긴다
   const names = new Set(sameSize.map(t => t.name ?? ''));
-  if (names.size > 1) {
-    const closest = sameSize.reduce((a, t) => (Math.abs(t.area - area) < Math.abs(a.area - area) ? t : a));
+  // 소재지 지번과 같은 지번의 거래가 있으면 그 단지명, 없으면 면적이 가장 가까운 거래의 단지명.
+  // 가장 가까운 면적이 여러 단지명에 똑같이 있으면(1차·2차가 같은 평면) 어느 단지인지 알 수 없어 그대로 둔다
+  const lotHit = names.size > 1 && keys.lot && sameSize.find(t => t.jibun != null && String(t.jibun).trim() === keys.lot);
+  const minGap = Math.min(...sameSize.map(t => Math.abs(t.area - area)));
+  const tied = new Set(sameSize.filter(t => Math.abs(t.area - area) === minGap).map(t => t.name ?? '')).size > 1;
+  if (names.size > 1 && tied && !lotHit) console.log(`\n--write: 단지명이 여럿(${[...names].join(', ')})이고 같은 면적이 양쪽에 있어 모두 씀 — 다른 차수 단지일 수 있음`);
+  if (names.size > 1 && (lotHit || !tied)) {
+    const closest = lotHit || sameSize.reduce((a, t) => (Math.abs(t.area - area) < Math.abs(a.area - area) ? t : a));
     const dropped = sameSize.filter(t => (t.name ?? '') !== (closest.name ?? ''));
     sameSize = sameSize.filter(t => (t.name ?? '') === (closest.name ?? ''));
-    console.log(`\n--write: 단지명이 여럿(${[...names].join(', ')}) — 면적이 가장 가까운 "${closest.name}"만 쓰고 ${dropped.length}건 제외`);
+    console.log(`\n--write: 단지명이 여럿(${[...names].join(', ')}) — ${lotHit ? '지번이 같은' : '면적이 가장 가까운'} "${closest.name}"만 쓰고 ${dropped.length}건 제외`);
   }
   // 오래 조회해도(--months 36) 평균이 옛 시세로 끌리지 않게: 최근 1년 거래가 있으면 그것만, 없으면 가장 최근 3건만
   const ref = until ?? todayKST();
