@@ -54,7 +54,8 @@ try {
   console.error('매각기일이 맞는지(연기·변경됐을 수 있음), 법원경매정보 사이트에서 재확인하세요.');
   process.exit(1);
 }
-const item = notice.items?.find(x => x.caseNumber === caseNumber && x.itemSeq === itemSeqArg);
+// 중복 사건은 공고에 "2025타경55937 2025타경59445 (중복)"처럼 나온다 — 첫 사건번호로 비교
+const item = notice.items?.find(x => String(x.caseNumber).split(/\s+/)[0] === caseNumber && x.itemSeq === itemSeqArg);
 if (!item) {
   console.error(`${saleDate} 매각공고에서 ${caseNumber} 물건번호 ${itemSeqArg}을 못 찾음(공고 ${notice.items?.length ?? 0}건 중). 매각기일·물건번호를 다시 확인하세요.`);
   process.exit(1);
