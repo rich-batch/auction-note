@@ -49,7 +49,7 @@ const MIN_LEAD_NEW = 4;    // 새 사건: 등록·작성·다음 날 머지까�
 const WINDOW_DAYS = 14;
 const MIN_PRICE = 100_000_000; // 서울·경기 아파트 최저가 1억 미만은 지분·특수물건일 가능성이 커서 뺀다
 // 공고 비고에 이런 말이 있으면 권리관계가 깔끔하지 않다고 보고 후보에서 뺀다.
-const RISKY = /유치권|법정지상권|대항력|선순위|임차권|전세권|지분|위반건축|대지권\s*(미등기|없음)|토지별도등기|가처분|가등기|인수|특별매각조건|재매각|농지취득|분묘|맹지|제시외/;
+const RISKY = /유치권|법정지상권|대항력|선순위|임차권|전세권|지분|위반건축|대지권\s*(미등기|없음)|토지별도등기|가처분|가등기|인수|특별매각조건|재매각|농지취득|분묘|맹지|제시외|소유권을?\s*상실|현금청산|정비사업|재건축|재개발/;
 
 // ---- 깔끔한가: 계산 결과 기준 ----
 function cleanReason(c) {
@@ -58,6 +58,9 @@ function cleanReason(c) {
   if (!isComputedFresh(c)) return 'compute.mjs 결과가 없거나 최신이 아님';
   const k = c.computed;
   if (k.ownership_risk) return '소유권 위험(선순위 가처분·가등기 등)';
+  // 등록 때 공고 비고는 source.note에만 남는다 — 위험 문구가 있으면 special이 비어 있어도 뺀다
+  const remark = /공고 비고: "([\s\S]*)"/.exec(c.source?.note ?? '')?.[1];
+  if (remark && RISKY.test(remark)) return `공고 비고에 주의 문구(${remark.match(RISKY)[0]})`;
   if ((c.special ?? []).length) return `특수 사항 ${c.special.length}건(${c.special.map(s => s.kind).join(', ')})`;
   if ((c.tenants ?? []).length) return `임차인·점유자 ${c.tenants.length}명 — 보증금·대항력을 공개 자료로 다 알 수 없음`;
   if (k.assumed_total_max == null) return "인수 예상액 미상(보증금·금액 정보 없음)";
