@@ -3,7 +3,7 @@ title: "경기 평택 힐스테이트평택 74㎡ 경매 (2026타경50362)"
 author: "rich-batch"
 date: 2026-12-07
 lastmod: 2026-12-07
-draft: true
+draft: false
 case: "pyeongtaek-2026ta50362"
 categories: ["권리분석·명도"]
 tags: [평택시, 아파트, "인수 권리 없음", 강제경매, 근저당권, 취하 가능성]

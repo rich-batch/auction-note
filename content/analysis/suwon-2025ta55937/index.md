@@ -3,7 +3,7 @@ title: "경기 용인 민속마을신창미션힐아파트 145㎡ 경매 (2025�
 author: "rich-batch"
 date: 2026-12-07
 lastmod: 2026-12-07
-draft: true
+draft: false
 case: "suwon-2025ta55937"
 categories: ["권리분석·명도"]
 tags: [용인시 기흥구, 아파트, "인수 권리 없음", 근저당권, 말소기준권리, 대형 평형]

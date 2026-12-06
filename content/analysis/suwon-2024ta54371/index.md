@@ -3,7 +3,7 @@ title: "경기 수원 만강아파트 66㎡ 경매 (2024타경54371)"
 author: "rich-batch"
 date: 2026-12-07
 lastmod: 2026-12-07
-draft: true
+draft: false
 case: "suwon-2024ta54371"
 categories: ["권리분석·명도"]
 tags: [수원시 팔달구, 아파트, "인수 권리 없음", 강제경매, 근저당권, 말소기준권리]
