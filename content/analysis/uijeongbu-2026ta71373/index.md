@@ -3,7 +3,7 @@ title: "경기 의정부 신도아크라티움 144㎡ 경매 (2026타경71373)"
 author: "rich-batch"
 date: 2026-12-08
 lastmod: 2026-12-08
-draft: true
+draft: false
 case: "uijeongbu-2026ta71373"
 categories: ["권리분석·명도"]
 tags: [의정부시, 아파트, "인수 권리 없음", 의정부동, 근저당권, 유찰, 대형 평형]
