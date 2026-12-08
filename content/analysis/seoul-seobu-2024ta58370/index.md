@@ -3,7 +3,7 @@ title: "서울 서대문구 두산아파트 60㎡ 경매 (2024타경58370)"
 author: "rich-batch"
 date: 2026-12-08
 lastmod: 2026-12-08
-draft: true
+draft: false
 case: "seoul-seobu-2024ta58370"
 categories: ["권리분석·명도"]
 tags: [서대문구, 아파트, "인수 권리 없음", 북아현동, 근저당권, 유찰, 감정가]

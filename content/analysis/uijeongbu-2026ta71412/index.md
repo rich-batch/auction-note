@@ -3,7 +3,7 @@ title: "경기 의정부 호원동흥화브라운빌아파트 85㎡ 경매 (2026
 author: "rich-batch"
 date: 2026-12-08
 lastmod: 2026-12-08
-draft: true
+draft: false
 case: "uijeongbu-2026ta71412"
 categories: ["권리분석·명도"]
 tags: [의정부시, 아파트, "인수 권리 없음", 호원동, 강제경매, 근저당권]

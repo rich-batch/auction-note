@@ -3,7 +3,7 @@ title: "서울 도봉구 현대아파트 85㎡ 경매 (2025타경6264)"
 author: "rich-batch"
 date: 2026-12-08
 lastmod: 2026-12-08
-draft: true
+draft: false
 case: "seoul-bukbu-2025ta6264"
 categories: ["권리분석·명도"]
 tags: [도봉구, 아파트, "인수 권리 없음", 쌍문동, 근저당권, 임의경매, 1층]

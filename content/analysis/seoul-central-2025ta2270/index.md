@@ -3,7 +3,7 @@ title: "서울 강남구 한화진넥스빌 39㎡ 경매 (2025타경2270)"
 author: "rich-batch"
 date: 2026-12-08
 lastmod: 2026-12-08
-draft: true
+draft: false
 case: "seoul-central-2025ta2270"
 categories: ["권리분석·명도"]
 tags: [강남구, 아파트, "인수 권리 없음", 역삼동, 강제경매, 근저당권, 유찰]

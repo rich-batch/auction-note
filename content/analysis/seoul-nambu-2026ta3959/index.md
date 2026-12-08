@@ -3,7 +3,7 @@ title: "서울 영등포구 영등포푸르지오 73㎡ 경매 (2026타경3959)"
 author: "rich-batch"
 date: 2026-12-08
 lastmod: 2026-12-08
-draft: true
+draft: false
 case: "seoul-nambu-2026ta3959"
 categories: ["권리분석·명도"]
 tags: [영등포구, 아파트, "인수 권리 없음", 영등포동, 강제경매, 근저당권, 경매 취하]
