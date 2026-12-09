@@ -121,15 +121,16 @@
     "checked_at": "2026-11-29"
   },
   "result": {
-    "outcome": null,
-    "winning_bid": null,
+    "outcome": "매각",
+    "winning_bid": 405888000,
     "bidders": null,
-    "checked_at": null
+    "checked_at": "2026-12-10",
+    "later": []
   },
   "computed": {
     "engine_version": 8,
     "input_hash": "886fc99b8bfa5a85",
-    "computed_at": "2026-11-28",
+    "computed_at": "2026-12-09",
     "base_right": {
       "index": 0,
       "date": "2021-11-18",

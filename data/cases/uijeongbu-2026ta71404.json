@@ -86,10 +86,11 @@
     "checked_at": "2026-12-01"
   },
   "result": {
-    "outcome": null,
-    "winning_bid": null,
+    "outcome": "매각",
+    "winning_bid": 272100000,
     "bidders": null,
-    "checked_at": null
+    "checked_at": "2026-12-10",
+    "later": []
   },
   "computed": {
     "engine_version": 8,
