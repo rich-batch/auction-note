@@ -1,51 +1,6 @@
 {
-  "status": "warn",
-  "steps": {
-    "pull": {
-      "status": "ok",
-      "note": "pull·시작 기록 푸시 정상(2026-12-08 시작, 세션이 12-10까지 이어짐)"
-    },
-    "results": {
-      "status": "warn",
-      "note": "법원 10건 조회 → 유찰 5건 반영. 5건은 분석 회차가 기일 내역에 없음(기일 변경 추정). 온비드 1건 타임아웃"
-    },
-    "scan": {
-      "status": "warn",
-      "note": "2026-12-22 대상. 온비드 후보 0건(시간 초과 후 재시도). 법원 6개 경매계 조회 완료"
-    },
-    "drafts": {
-      "status": "warn",
-      "note": "suwon-2026ta50850 등록·글 작성·검사 PASS, 브랜치 커밋이 권한 모드에서 거부돼 PR 못 올림. suwon-2026ta51009 등록은 법원경매정보 네트워크 오류"
-    }
-  },
-  "results": [
-    "seoul-central-2026ta121 12-02 유찰",
-    "seoul-nambu-2026ta6218 12-03 유찰",
-    "seoul-nambu-2026ta6538 12-03 유찰",
-    "uijeongbu-2026ta70237 12-02 유찰",
-    "uijeongbu-2026ta70636 12-02 유찰(정지 코드 03)"
-  ],
-  "prs": [],
-  "candidates": [
-    "아파트 수원 장안구 청솔마을에스케이.한화 157㎡ 최저 5억7680만, 유찰 1 (등록함)",
-    "아파트 용인 기흥구 보라마을현대모닝사이드 최저 3억940만, 유찰 1 (등록 실패)",
-    "아파트 김포 운양동 한강신도시롯데캐슬 최저 5억2220만, 유찰 1",
-    "아파트 수원 장안구 밤꽃마을뜨란채 최저 2억9470만, 유찰 1",
-    "아파트 수원 권선구 서수원엠코타운르본느 최저 2억9960만, 유찰 1"
-  ],
-  "errors": [
-    "fetch-onbid-result onbid-20260800047066: TimeoutError (bidrsltmng 페이지 networkidle)",
-    "fetch-court B000250 2026타경51009: Court Auction network error PGJ159M00 — This operation was aborted",
-    "fetch-court-docs suwon-2026ta50850 1차: fetch failed (2차 성공)",
-    "법원 결과: seoul-bukbu-2025ta13948·2025ta2569·2026ta10506, seoul-central-2026ta101531·2026ta48 분석 회차가 기일 내역에 없음",
-    "PR 단계: 예약 실행 권한 모드가 scratchpad worktree git·브랜치 전환을 거부"
-  ],
-  "todo": [
-    "suwon-2026ta50850 글·조사 노트가 작업 트리에 미추적 상태로 남음 — analysis/suwon-2026ta50850 브랜치로 커밋·PR(main에 직접 넣지 말 것)",
-    "uijeongbu-2026ta70636 정지 코드 03 — 절차 정지 여부 확인",
-    "기일 변경 추정 5건의 새 기일 확인",
-    "예약 작업 권한에 worktree git 허용 검토"
-  ],
   "date": "2026-12-10",
-  "finished_at": "2026-12-09T20:54:48.853Z"
+  "status": "running",
+  "started_at": "2026-12-09T20:56:27.478Z",
+  "runs": 1
 }
