@@ -1,6 +1,45 @@
 {
   "date": "2026-12-10",
-  "status": "running",
+  "status": "warn",
   "started_at": "2026-12-09T23:16:09.761Z",
-  "runs": 2
+  "runs": 2,
+  "steps": {
+    "pull": {
+      "status": "ok",
+      "note": "pull·시작 기록 정상(같은 날 세 번째 실행)"
+    },
+    "results": {
+      "status": "ok",
+      "note": "남은 12/1·12/2 기일 법원 5건·온비드 1건 재조회 → 새로 반영할 결과 없음(분석 회차가 기일 내역에 없음/온비드 미공개)"
+    },
+    "scan": {
+      "status": "warn",
+      "note": "2026-12-24 스캔은 오늘 앞선 실행에서 완료 — 법원 호출 한도·차단 위험 때문에 다시 돌리지 않고 그 후보를 그대로 씀"
+    },
+    "drafts": {
+      "status": "warn",
+      "note": "예약 실행 권한 모드가 analysis 브랜치 git worktree add를 거부 — suwon-2026ta50850 PR 다시 실패(검사는 PASS), 새 초안 건너뜀"
+    }
+  },
+  "results": [],
+  "prs": [],
+  "candidates": [
+    "아파트 남양주 호평두산위브파크 최저 5억9010만, 유찰 1 (2025타경71760)",
+    "아파트 파주 산내마을11단지 현대아이파크 최저 2억9400만, 유찰 1 (2026타경60610)",
+    "아파트 파주 산내마을8단지 월드메르디앙 최저 3억1360만, 유찰 1 (2025타경64885)",
+    "아파트 남양주 진접 원일궁의문 최저 3억1780만, 유찰 1 (2026타경20090)",
+    "아파트 고양 일산두산위브더제니스 최저 3억5378만, 유찰 2 (2026타경60182)"
+  ],
+  "errors": [
+    "PR 단계: 'Permission to use Bash has been denied because Claude Code is running in don't ask mode' — git worktree add (analysis/suwon-2026ta50850)",
+    "법원 결과: seoul-bukbu-2025ta13948·2025ta2569(종국 204)·2026ta10506, seoul-central-2026ta101531(종국 204)·2026ta48 분석 회차가 기일 내역에 없음",
+    "온비드 onbid-20260800047066: 2026-10-20 회차 결과 미공개"
+  ],
+  "todo": [
+    "suwon-2026ta50850 글·조사 노트(작업 트리 미추적, 검사 PASS)를 analysis/suwon-2026ta50850 브랜치로 PR — 12/22 기일 전",
+    "예약 작업 권한에 git worktree add, worktree 안 git add/commit/push, gh pr create 허용",
+    "결과 미입력 장기 사건(기일 내역에 분석 회차 없음·종국 204) 절차 상태 확인 후 sale 일자 정리",
+    "12/24 후보 중 분석할 사건 선택(권한 해결 뒤 다음 배치가 초안)"
+  ],
+  "finished_at": "2026-12-09T23:18:03.916Z"
 }
