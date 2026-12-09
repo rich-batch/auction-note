@@ -3,7 +3,7 @@ title: "경기 고양 위시티일산자이4단지 163㎡ 경매 (2024타경8772
 author: "rich-batch"
 date: 2026-12-09
 lastmod: 2026-12-09
-draft: true
+draft: false
 case: "goyang-2024ta87729"
 categories: ["권리분석·명도"]
 tags: [고양시 일산동구, 아파트, "인수 권리 없음", 유찰, 근저당권, 실거래가]

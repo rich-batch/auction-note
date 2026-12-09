@@ -3,7 +3,7 @@ title: "경기 고양 일산두산위브더제니스 96㎡ 경매 (2026타경618
 author: "rich-batch"
 date: 2026-12-09
 lastmod: 2026-12-09
-draft: true
+draft: false
 case: "goyang-2026ta61847"
 categories: ["권리분석·명도"]
 tags: [고양시 일산서구, 아파트, "인수 권리 없음", 임의경매, 근저당권, 실거래가]

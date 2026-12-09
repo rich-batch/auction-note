@@ -3,7 +3,7 @@ title: "경기 김포 은여울마을경남아너스빌 75㎡ 경매 (2026타경
 author: "rich-batch"
 date: 2026-12-09
 lastmod: 2026-12-09
-draft: true
+draft: false
 case: "bucheon-2026ta31672"
 categories: ["권리분석·명도"]
 tags: [김포시, 아파트, "인수 권리 없음", 유찰, 근저당권, 실거래가]

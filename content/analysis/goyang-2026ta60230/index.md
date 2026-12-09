@@ -3,7 +3,7 @@ title: "경기 파주 파주힐스테이트1차 85㎡ 경매 (2026타경60230)"
 author: "rich-batch"
 date: 2026-12-09
 lastmod: 2026-12-09
-draft: true
+draft: false
 case: "goyang-2026ta60230"
 categories: ["권리분석·명도"]
 tags: [파주시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 실거래가]

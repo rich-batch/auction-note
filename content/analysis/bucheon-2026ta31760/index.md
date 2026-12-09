@@ -3,7 +3,7 @@ title: "경기 부천 풍남아파트 49㎡ 경매 (2026타경31760)"
 author: "rich-batch"
 date: 2026-12-09
 lastmod: 2026-12-09
-draft: true
+draft: false
 case: "bucheon-2026ta31760"
 categories: ["권리분석·명도"]
 tags: [부천시 소사구, 아파트, "인수 권리 없음", 임의경매, 근저당권, 실거래가]
