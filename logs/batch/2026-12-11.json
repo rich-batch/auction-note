@@ -1,6 +1,45 @@
 {
   "date": "2026-12-11",
-  "status": "running",
+  "status": "warn",
   "started_at": "2026-12-10T23:16:10.052Z",
-  "runs": 1
+  "runs": 1,
+  "steps": {
+    "pull": {
+      "status": "ok",
+      "note": "pull·시작 기록 정상"
+    },
+    "results": {
+      "status": "ok",
+      "note": "12/8~12/10 기일 법원 10건 조회 → 4건 반영(매각 2, 유찰 2), 6건은 분석 회차가 기일 내역에 없음. 온비드 1건 미공개"
+    },
+    "scan": {
+      "status": "warn",
+      "note": "대상일 12/25가 성탄절(공휴일)이라 12/28(월)로 스캔 — 공매·관심 법원 12곳 모두 후보 0건(공고 미게시로 보임)"
+    },
+    "drafts": {
+      "status": "warn",
+      "note": "후보 없음으로 새 초안 없음. suwon-2026ta50850 PR 재시도: worktree는 만들었으나 worktree 안 git add/commit이 예약 실행 권한 모드에서 거부돼 실패(정리함)"
+    }
+  },
+  "results": [
+    "namyangju-2025ta4623 매각 217,650,000원 (최저 179,900,000원)",
+    "uijeongbu-2026ta150 매각 560,970,909원 (최저 433,300,000원)",
+    "namyangju-2026ta20132 유찰 (최저 504,000,000원)",
+    "seoul-nambu-2026ta6152 유찰 (최저 484,800,000원)"
+  ],
+  "prs": [],
+  "candidates": [],
+  "errors": [
+    "PR 단계: 'Permission to use Bash has been denied because Claude Code is running in don't ask mode' — 스크래치 worktree 안 git add (analysis/suwon-2026ta50850), cp도 거부",
+    "법원 결과: seoul-nambu-2026ta33·2026ta6550, uijeongbu-2026ta303(종국 204), seoul-nambu-2026ta6295, seoul-seobu-2026ta50397, uijeongbu-2026ta71596 분석 회차가 기일 내역에 없음",
+    "온비드 onbid-20260800047066: 2026-10-20 회차 결과 미공개",
+    "스캔 2026-12-28: 공매·경매 후보 0건"
+  ],
+  "todo": [
+    "suwon-2026ta50850 글·조사 노트(작업 트리 미추적, 검사 PASS) PR 직접 올리기 — 12/22 기일 전",
+    "예약 작업 권한에 스크래치 worktree 안 git add/commit/push, cp 허용",
+    "유찰된 namyangju-2026ta20132·seoul-nambu-2026ta6152 다음 회차로 sale 옮길지 판단",
+    "결과 미입력 장기 사건(기일 내역에 분석 회차 없음·종국 204) 절차 상태 확인 후 sale 일자 정리"
+  ],
+  "finished_at": "2026-12-10T23:30:51.689Z"
 }
