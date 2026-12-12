@@ -1,6 +1,45 @@
 {
   "date": "2026-12-12",
-  "status": "running",
+  "status": "warn",
   "started_at": "2026-12-11T23:54:00.051Z",
-  "runs": 1
+  "runs": 1,
+  "steps": {
+    "pull": {
+      "status": "ok",
+      "note": "pull·시작 기록 정상"
+    },
+    "results": {
+      "status": "ok",
+      "note": "12/11 기일 수원 3건 반영(매각 1, 유찰 2). 어제 미반영 6건 재조회 — 여전히 분석 회차가 기일 내역에 없음. 온비드 1건 미공개"
+    },
+    "scan": {
+      "status": "warn",
+      "note": "대상일 12/26(토)→12/28(월). 공매 후보 0건, 관심 법원 12곳 중 5곳 조회(후보 0건) 후 조회가 법원당 10분 넘게 걸려 기록 마감(11시 감시) 때문에 중단"
+    },
+    "drafts": {
+      "status": "warn",
+      "note": "후보 없음으로 새 초안 없음. suwon-2026ta50850 PR 재시도 — worktree 안 git 명령이 예약 실행 권한에서 또 거부돼 실패(worktree 정리함)"
+    }
+  },
+  "results": [
+    "suwon-2025ta57430 매각 196,000,000원 (최저 196,000,000원)",
+    "suwon-2025ta55937 유찰 (최저 514,000,000원)",
+    "suwon-2025ta57548 유찰 (최저 85,000,000원)"
+  ],
+  "prs": [],
+  "candidates": [],
+  "errors": [
+    "PR 단계: 'Permission to use Bash has been denied because Claude Code is running in don't ask mode' — worktree 안 git add/status (analysis/suwon-2026ta50850), cp도 거부",
+    "법원 결과: seoul-nambu-2026ta33·2026ta6550, uijeongbu-2026ta303(종국 204), seoul-nambu-2026ta6295, seoul-seobu-2026ta50397, uijeongbu-2026ta71596 분석 회차가 기일 내역에 없음(이틀째)",
+    "온비드 onbid-20260800047066: 2026-10-20 회차 결과 미공개",
+    "스캔 2026-12-28: 법원 조회 지연으로 5/12곳에서 중단(차단 메시지는 없음)"
+  ],
+  "todo": [
+    "suwon-2026ta50850 글·조사 노트(작업 트리 미추적, 검사 PASS) PR 직접 올리기 — 12/22 기일 전",
+    "예약 작업 권한에 worktree 안 git add/commit/push 허용(로컬 브랜치 analysis/suwon-2026ta50850은 main과 같은 커밋으로 남아 있음)",
+    "유찰된 suwon-2025ta55937·suwon-2025ta57548 다음 회차로 sale 옮길지 판단",
+    "결과 미입력 장기 사건(기일 내역에 분석 회차 없음·종국 204) 절차 상태 확인 후 sale 일자 정리",
+    "법원 스캔이 느려진 원인(세션 지연) 확인 — 12/28 나머지 7개 법원 미조회"
+  ],
+  "finished_at": "2026-12-12T02:05:28.018Z"
 }
