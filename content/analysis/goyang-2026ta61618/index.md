@@ -3,7 +3,7 @@ title: "경기 파주 가람마을9단지남양휴튼 121㎡ 경매 (2026타경6
 author: "rich-batch"
 date: 2026-12-15
 lastmod: 2026-12-15
-draft: true
+draft: false
 case: "goyang-2026ta61618"
 categories: ["권리분석·명도"]
 tags: [파주시, 아파트, "인수 권리 없음", 와동동, 근저당권, 임의경매]

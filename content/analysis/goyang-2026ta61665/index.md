@@ -3,7 +3,7 @@ title: "경기 파주 산내마을8단지 월드메르디앙 117㎡ 경매 (2026
 author: "rich-batch"
 date: 2026-12-15
 lastmod: 2026-12-15
-draft: true
+draft: false
 case: "goyang-2026ta61665"
 categories: ["권리분석·명도"]
 tags: [파주시, 아파트, "인수 권리 없음", 목동동, 근저당권, 임의경매]
