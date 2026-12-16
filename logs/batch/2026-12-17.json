@@ -1,6 +1,43 @@
 {
   "date": "2026-12-17",
-  "status": "running",
+  "status": "warn",
   "started_at": "2026-12-16T23:11:11.305Z",
-  "runs": 1
+  "runs": 1,
+  "steps": {
+    "pull": {
+      "status": "warn",
+      "note": "미추적 goyang-2025ta65236 예전 초안 2개가 머지본(#380)과 충돌해 pull 실패 → private/backup-2026-12-17에 백업 후 공개본으로 덮어쓰고 pull·시작 기록 정상"
+    },
+    "results": {
+      "status": "warn",
+      "note": "12/16 기일 발행 6건 + 12/15 미확인 4건 조회 — 7건 반영(매각 2·유찰 5). 3건은 분석 회차가 기일 내역에 없음(종국 204 2건). 온비드 1건 결과 미공개"
+    },
+    "scan": {
+      "status": "ok",
+      "note": "대상일 12/31(목). 온비드 0건, 관심 법원 12곳 모두 그날 공고 없음"
+    },
+    "drafts": {
+      "status": "ok",
+      "note": "후보 0건이라 새 초안 없음"
+    }
+  },
+  "results": [
+    "goyang-2024ta87729 매각 800,000,000원(최저 449,820,000원)",
+    "suwon-2025ta57404 매각 279,599,900원(최저 240,100,000원)",
+    "유찰: goyang-2025ta7263, goyang-2026ta61847, namyangju-2025ta72594, suwon-2025ta58505, seoul-bukbu-2025ta13782"
+  ],
+  "prs": [],
+  "candidates": [],
+  "errors": [
+    "git pull: 미추적 파일(content/analysis/goyang-2025ta65236/index.md 등)이 병합으로 덮어써짐 — 중지",
+    "fetch-court-result: seoul-bukbu-2026ta10454·seoul-central-2026ta100843(종국 204), seoul-seobu-2024ta58370 분석 회차(12/15)가 기일 내역에 없음 — 쓰지 않음",
+    "fetch-onbid-result onbid-20260800047066: 분석 회차(2026-10-20) 결과 아직 미공개"
+  ],
+  "todo": [
+    "유찰 5건 다음 회차로 sale 옮길지 판단",
+    "기일 내역에 없는 3건(서울북부·서울중앙·서울서부) 종국·변경 여부 확인",
+    "로컬 미추적 초안 goyang-2025ta65092·suwon-2026ta50850 PR로 올릴지 결정(이월)",
+    "private/backup-2026-12-17의 65236 예전 초안 필요 없으면 삭제"
+  ],
+  "finished_at": "2026-12-16T23:26:02.162Z"
 }
