@@ -58,15 +58,16 @@
     "checked_at": "2026-12-03"
   },
   "result": {
-    "outcome": null,
+    "outcome": "유찰",
     "winning_bid": null,
     "bidders": null,
-    "checked_at": null
+    "checked_at": "2026-12-18",
+    "later": []
   },
   "computed": {
     "engine_version": 8,
     "input_hash": "300aa9a2583f305a",
-    "computed_at": "2026-12-02",
+    "computed_at": "2026-12-17",
     "base_right": {
       "index": 0,
       "date": "2012-03-27",
