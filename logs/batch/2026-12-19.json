@@ -1,6 +1,48 @@
 {
   "date": "2026-12-19",
-  "status": "running",
+  "status": "warn",
   "started_at": "2026-12-18T23:54:28.897Z",
-  "runs": 1
+  "runs": 1,
+  "steps": {
+    "pull": {
+      "status": "ok",
+      "note": "pull·시작 기록 정상"
+    },
+    "results": {
+      "status": "warn",
+      "note": "8건 반영(매각 3·유찰 5). 기일이 지난 28건은 분석 회차가 법원 기일 내역에 없어 미반영, 온비드 1건은 결과 미공개. 반영한 2건은 권리 입력 문제로 compute INVALID"
+    },
+    "scan": {
+      "status": "ok",
+      "note": "대상일 1/2(토) → 1/4(월). 온비드 1건(자동차), 관심 법원 12곳 모두 2027-01 공고 0건. B000251은 네트워크 오류 후 1회 재조회로 정상"
+    },
+    "drafts": {
+      "status": "warn",
+      "note": "유일한 후보(온비드 화물차·기타일반재산·유찰 0)는 어제와 같은 물건, 공개 자료로 권리 판단이 안 돼 건너뜀. 새 초안 없음"
+    }
+  },
+  "results": [
+    "suwon-2025ta57633 매각 957,800,000원(최저 900,000,000원)",
+    "suwon-2023ta55360 매각 673,210,000원(최저 523,600,000원)",
+    "seoul-bukbu-2025ta11860 매각 1,152,768,000원(최저 930,000,000원)",
+    "유찰: suwon-2024ta54371, suwon-2025ta57958, suwon-2025ta58501, seoul-central-2026ta101475, seoul-central-2026ta181"
+  ],
+  "prs": [],
+  "candidates": [
+    "자동차(화물) 온비드 2026-1200-070854 봉고Ⅲ 1톤, 최저 8,500,000원, 유찰 0, 기타일반재산 — 건너뜀"
+  ],
+  "errors": [
+    "fetch-onbid-result onbid-20260800047066: 분석한 회차(2026-10-20) 결과가 아직 공개되지 않음",
+    "compute seoul-bukbu-2025ta11860 INVALID: rights[0].date(접수일)는 YYYY-MM-DD",
+    "compute seoul-central-2026ta101475 INVALID: rights[0].kind 강제(공유물분할)경매개시결정는 허용 목록에 없음",
+    "scan-court B000251·fetch-court-result seoul-seobu-2026ta50397: Court Auction network error … fetch failed (각 1회 재조회로 정상 응답)",
+    "fetch-court-result 28건: 분석 회차가 기일 내역에 없음 — 기일이 바뀌었을 수 있다"
+  ],
+  "todo": [
+    "다음 회차로 옮길지 판단: seoul-central-2026ta101475(2027-01-13 최저 2,192,000,000원), seoul-central-2026ta181(2027-01-13 최저 324,000,000원)",
+    "기일 변경 확인: incheon-2025ta509176은 2026-11-23 매각 338,200,000원, seoul-dongbu-2025ta385는 2027-01-18 최저 2,392,000,000원 예정 — sale_date 수정 여부 결정",
+    "분석 회차가 사라진 나머지 26건 종국·정지 여부 정리",
+    "로컬 미추적 초안 suwon-2026ta50850(기일 12/22)·goyang-2025ta65092(기일 12/30) PR로 올릴지 결정(이월)"
+  ],
+  "finished_at": "2026-12-19T14:26:13.083Z"
 }
