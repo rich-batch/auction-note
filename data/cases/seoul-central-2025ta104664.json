@@ -80,8 +80,16 @@
     "outcome": "유찰",
     "winning_bid": null,
     "bidders": null,
-    "checked_at": "2026-11-08",
-    "later": []
+    "checked_at": "2026-12-20",
+    "later": [
+      {
+        "date": "2026-12-08",
+        "minimum": 301600000,
+        "outcome": "유찰",
+        "winning_bid": null,
+        "bidders": null
+      }
+    ]
   },
   "computed": {
     "engine_version": 8,
