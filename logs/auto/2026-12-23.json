@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-23",
+  "runs": [
+    {
+      "started_at": "2026-12-22T22:13:56.529Z",
+      "start": {
+        "five_hour": 0,
+        "seven_day": 0.49
+      },
+      "finished_at": "2026-12-22T23:09:43.559Z",
+      "end": {
+        "five_hour": 0.02,
+        "seven_day": 0.5
+      },
+      "articles": [
+        "suwon-2025ta1673"
+      ],
+      "used": {
+        "five_hour": 0.02,
+        "seven_day": 0.01
+      },
+      "per_article": {
+        "five_hour": 0.02,
+        "seven_day": 0.01
+      }
+    }
+  ]
+}
