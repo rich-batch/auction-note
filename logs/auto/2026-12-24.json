@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-24",
+  "runs": [
+    {
+      "started_at": "2026-12-23T22:13:38.539Z",
+      "start": {
+        "five_hour": 0.01,
+        "seven_day": 0.58
+      },
+      "finished_at": "2026-12-23T22:37:51.073Z",
+      "end": {
+        "five_hour": 0.03,
+        "seven_day": 0.58
+      },
+      "articles": [
+        "seoul-central-2026ta100159"
+      ],
+      "used": {
+        "five_hour": 0.02,
+        "seven_day": 0
+      },
+      "per_article": {
+        "five_hour": 0.02,
+        "seven_day": 0
+      }
+    }
+  ]
+}
