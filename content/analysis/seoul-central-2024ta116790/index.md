@@ -3,7 +3,7 @@ title: "서울 관악구 건영신림5차아파트 115㎡ 경매 (2024타경1167
 author: "rich-batch"
 date: 2026-12-24
 lastmod: 2026-12-24
-draft: true
+draft: false
 case: "seoul-central-2024ta116790"
 categories: ["권리분석·명도"]
 tags: [관악구, 아파트, "인수 권리 없음", 강제경매, 근저당권, 중복사건]

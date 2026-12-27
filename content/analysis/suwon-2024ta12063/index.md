@@ -3,7 +3,7 @@ title: "경기 화성 동탄역시범대원칸타빌아파트 85㎡ 경매 (2024
 author: "rich-batch"
 date: 2026-12-23
 lastmod: 2026-12-23
-draft: true
+draft: false
 case: "suwon-2024ta12063"
 categories: ["권리분석·명도"]
 tags: [화성시, 아파트, "인수 권리 없음", 근저당권, 임의경매, 기일 변경]

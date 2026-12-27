@@ -3,7 +3,7 @@ title: "서울 동작구 상도더샾아파트 85㎡ 경매 (2026타경100159)"
 author: "rich-batch"
 date: 2026-12-24
 lastmod: 2026-12-24
-draft: true
+draft: false
 case: "seoul-central-2026ta100159"
 categories: ["권리분석·명도"]
 tags: [동작구, 아파트, "인수 권리 없음", 공유물분할, 말소기준권리, 근저당권]
