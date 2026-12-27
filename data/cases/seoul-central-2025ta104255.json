@@ -1,0 +1,58 @@
+{
+  "id": "seoul-central-2025ta104255",
+  "source": {
+    "checked_at": "2026-12-28",
+    "documents": [
+      "매각물건명세서",
+      "현황조사서"
+    ],
+    "type": "court",
+    "note": "법원경매정보 courtauction.go.kr — court-auction-notice-search로 조회(사건 조회 + 2027-01-05 매각공고 상세). 청구금액 0원."
+  },
+  "case": {
+    "number": "2025타경104255",
+    "item_no": 1,
+    "court": "서울중앙지방법원",
+    "kind": "공유물분할을위한경매",
+    "category": "apartment",
+    "region": "서울특별시 강남구 삼성동 2 서광아파트 102동 1층104호",
+    "area_m2": 59.67
+  },
+  "sale": {
+    "appraisal": 1970000000,
+    "minimum": 1576000000,
+    "failed_rounds": 1,
+    "sale_date": "2027-01-05",
+    "dividend_deadline": "2026-01-19",
+    "resale": false
+  },
+  "rights": [
+    {
+      "date": "",
+      "receipt_no": null,
+      "kind": "근저당권",
+      "amount": null,
+      "holder_type": "은행",
+      "note": ""
+    }
+  ],
+  "tenants": [],
+  "special": [],
+  "spec_sheet": {
+    "base_right_text": "주영애 지분: 2025.11.5. 경매개시결정\n김혜진 지분: 2023.12.19. 가압류",
+    "surviving_rights_text": "",
+    "superficies_text": "",
+    "remarks": ""
+  },
+  "market": {
+    "trades": [],
+    "source_url": null,
+    "checked_at": null
+  },
+  "result": {
+    "outcome": null,
+    "winning_bid": null,
+    "bidders": null,
+    "checked_at": null
+  }
+}
