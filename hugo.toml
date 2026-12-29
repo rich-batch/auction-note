@@ -17,7 +17,7 @@ defaultTheme = 'light'
 mainSections = ['guide', 'analysis']
 # 구글 애드센스 게시자 ID. 비워 두면 광고 코드를 넣지 않는다(layouts/_partials/adsense.html).
 # 애드센스 > 계정 > 계정 정보의 "게시자 ID"(pub-로 시작)를 'ca-pub-0000000000000000' 형식으로 적는다.
-adsenseClient = '' # TODO: 게시자 ID 받으면 채우기
+adsenseClient = 'ca-pub-6239467171264221'
 
 [related]
   threshold = 20
