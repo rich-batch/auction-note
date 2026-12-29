@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "runs": [
+    {
+      "started_at": "2026-12-29T22:13:53.854Z",
+      "start": {
+        "five_hour": 0,
+        "seven_day": 0.53
+      },
+      "finished_at": "2026-12-29T22:58:49.713Z",
+      "end": {
+        "five_hour": 0.01,
+        "seven_day": 0.53
+      },
+      "articles": [],
+      "used": {
+        "five_hour": 0.01,
+        "seven_day": 0
+      }
+    }
+  ]
+}
