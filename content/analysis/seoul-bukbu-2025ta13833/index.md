@@ -3,7 +3,7 @@ title: "서울 도봉구 방학동삼성래미안 135㎡ 경매 (2025타경13833
 author: "rich-batch"
 date: 2026-12-30
 lastmod: 2026-12-30
-draft: true
+draft: false
 case: "seoul-bukbu-2025ta13833"
 categories: ["권리분석·명도"]
 tags: [도봉구, 아파트, "인수 권리 없음", 임의경매, 근저당권, 후순위 임차인]

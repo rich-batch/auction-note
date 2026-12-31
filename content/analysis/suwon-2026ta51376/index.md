@@ -3,7 +3,7 @@ title: "경기 용인 서희스타힐스포레스트 60㎡ 경매 (2026타경513
 author: "rich-batch"
 date: 2026-12-30
 lastmod: 2026-12-30
-draft: true
+draft: false
 case: "suwon-2026ta51376"
 categories: ["권리분석·명도"]
 tags: [용인시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 후순위 임차인]

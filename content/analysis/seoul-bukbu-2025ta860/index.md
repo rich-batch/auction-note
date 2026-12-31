@@ -3,7 +3,7 @@ title: "서울 동대문구 청량리현대코아 69㎡ 경매 (2025타경860)"
 author: "rich-batch"
 date: 2026-12-29
 lastmod: 2026-12-29
-draft: true
+draft: false
 case: "seoul-bukbu-2025ta860"
 categories: ["권리분석·명도"]
 tags: [동대문구, 아파트, "인수 권리 없음", 임의경매, 근저당권, 중복경매]

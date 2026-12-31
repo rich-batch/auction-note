@@ -3,7 +3,7 @@ title: "경기 하남 미사힐즈파크푸르지오3단지 99㎡ 경매 (2025�
 author: "rich-batch"
 date: 2026-12-28
 lastmod: 2026-12-28
-draft: true
+draft: false
 case: "seongnam-2025ta52781"
 categories: ["권리분석·명도"]
 tags: [하남시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 전입세대]

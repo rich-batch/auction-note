@@ -3,7 +3,7 @@ title: "경기 파주 해솔마을7단지롯데캐슬 84㎡ 경매 (2026타경61
 author: "rich-batch"
 date: 2026-12-29
 lastmod: 2026-12-29
-draft: true
+draft: false
 case: "goyang-2026ta61642"
 categories: ["권리분석·명도"]
 tags: [파주시, 아파트, "인수 권리 없음", 임의경매, 근저당권, 저층]

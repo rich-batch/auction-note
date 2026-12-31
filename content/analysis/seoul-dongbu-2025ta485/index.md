@@ -3,7 +3,7 @@ title: "서울 송파구 올림픽선수기자촌아파트 83㎡ 경매 (2025타
 author: "rich-batch"
 date: 2026-12-28
 lastmod: 2026-12-28
-draft: true
+draft: false
 case: "seoul-dongbu-2025ta485"
 categories: ["권리분석·명도"]
 tags: [송파구, 아파트, "인수 권리 없음", 임의경매, 근저당권, 임차인, 명도]
