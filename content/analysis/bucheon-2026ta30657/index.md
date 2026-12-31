@@ -3,7 +3,7 @@ title: "경기 김포 청송마을 114㎡ 경매 (2026타경30657)"
 author: "rich-batch"
 date: 2026-12-31
 lastmod: 2026-12-31
-draft: true
+draft: false
 case: "bucheon-2026ta30657"
 categories: ["권리분석·명도"]
 tags: [김포시, 아파트, "인수 권리 없음", 근저당권, 임의경매, 실거래가]

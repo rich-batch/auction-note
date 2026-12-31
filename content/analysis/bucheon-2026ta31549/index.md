@@ -3,7 +3,7 @@ title: "경기 김포 수기마을 힐스테이트 1단지 85㎡ 경매 (2026타
 author: "rich-batch"
 date: 2026-12-31
 lastmod: 2026-12-31
-draft: true
+draft: false
 case: "bucheon-2026ta31549"
 categories: ["권리분석·명도"]
 tags: [김포시, 아파트, "확인할 권리 있음", 대항력, 선순위 임차인, 근저당권]
