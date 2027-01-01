@@ -71,11 +71,18 @@
     "outcome": "유찰",
     "winning_bid": null,
     "bidders": null,
-    "checked_at": "2026-12-02",
+    "checked_at": "2027-01-02",
     "later": [
       {
         "date": "2026-11-23",
         "minimum": 132055000,
+        "outcome": "유찰",
+        "winning_bid": null,
+        "bidders": null
+      },
+      {
+        "date": "2026-12-23",
+        "minimum": 92438000,
         "outcome": "유찰",
         "winning_bid": null,
         "bidders": null
@@ -85,7 +92,7 @@
   "computed": {
     "engine_version": 8,
     "input_hash": "41e9d5770913b82a",
-    "computed_at": "2026-12-02",
+    "computed_at": "2027-01-01",
     "base_right": {
       "index": 0,
       "date": "2023-03-08",

@@ -58,7 +58,7 @@
     "outcome": "유찰",
     "winning_bid": null,
     "bidders": null,
-    "checked_at": "2026-12-20",
+    "checked_at": "2027-01-02",
     "later": [
       {
         "date": "2026-11-26",
@@ -72,7 +72,7 @@
   "computed": {
     "engine_version": 8,
     "input_hash": "e118594a21701af1",
-    "computed_at": "2026-11-24",
+    "computed_at": "2027-01-01",
     "base_right": {
       "index": 0,
       "date": "2023-02-27",

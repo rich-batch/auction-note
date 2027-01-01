@@ -103,13 +103,13 @@
     "outcome": "유찰",
     "winning_bid": null,
     "bidders": null,
-    "checked_at": "2026-12-08",
+    "checked_at": "2027-01-02",
     "later": []
   },
   "computed": {
     "engine_version": 8,
     "input_hash": "47058ef0332a9bfa",
-    "computed_at": "2026-12-08",
+    "computed_at": "2027-01-01",
     "base_right": {
       "index": 0,
       "date": "2025-07-31",
