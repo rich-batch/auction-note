@@ -3,7 +3,7 @@ title: "경기 용인 동성아파트 60㎡ 경매 (2026타경50169)"
 author: "rich-batch"
 date: 2027-01-02
 lastmod: 2027-01-02
-draft: true
+draft: false
 case: "suwon-2026ta50169"
 categories: ["권리분석·명도"]
 tags: [기흥구, 아파트, "인수 권리 없음", 근저당권, 체납관리비, 인도명령]
