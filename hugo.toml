@@ -15,6 +15,9 @@ author = 'rich-batch'
 defaultTheme = 'light'
 # 홈은 layouts/home.html(경매 일정 | 경매 가이드 탭)이 그린다. mainSections는 RSS 등 테마 기능용
 mainSections = ['guide', 'analysis']
+# 구글 애드센스 게시자 ID. 비워 두면 광고 코드를 넣지 않는다(layouts/_partials/adsense.html).
+# 애드센스 > 계정 > 계정 정보의 "게시자 ID"(pub-로 시작)를 'ca-pub-0000000000000000' 형식으로 적는다.
+adsenseClient = 'ca-pub-6239467171264221'
 
 [related]
   threshold = 20

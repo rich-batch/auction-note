@@ -1,0 +1,12 @@
+{{- /*
+  구글 애드센스 로더. 모든 페이지 <head>에 들어간다(extend_head.html → PaperMod head.html).
+  - hugo.toml [params] adsenseClient가 비어 있으면 아무것도 넣지 않는다.
+  - 로컬 미리보기(hugo server)에서는 넣지 않는다 — 본인 클릭·무효 노출 방지. 실제 배포(hugo --minify)에서만.
+  - 광고 단위를 따로 만들지 않고 자동 광고로 쓴다: 애드센스 > 광고 > 사이트별로 "자동 광고"를 켜면 위치는 구글이 정한다.
+*/ -}}
+{{- with site.Params.adsenseClient }}
+{{- if hugo.IsProduction }}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="{{ . }}">
+{{- end }}
+{{- end }}
